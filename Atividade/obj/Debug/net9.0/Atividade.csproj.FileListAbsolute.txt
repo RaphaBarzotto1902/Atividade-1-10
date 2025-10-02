@@ -1,0 +1,14 @@
+C:\Users\450974\Desktop\Atividade1-10\Atividade\bin\Debug\net9.0\Atividade.exe
+C:\Users\450974\Desktop\Atividade1-10\Atividade\bin\Debug\net9.0\Atividade.deps.json
+C:\Users\450974\Desktop\Atividade1-10\Atividade\bin\Debug\net9.0\Atividade.runtimeconfig.json
+C:\Users\450974\Desktop\Atividade1-10\Atividade\bin\Debug\net9.0\Atividade.dll
+C:\Users\450974\Desktop\Atividade1-10\Atividade\bin\Debug\net9.0\Atividade.pdb
+C:\Users\450974\Desktop\Atividade1-10\Atividade\obj\Debug\net9.0\Atividade.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\450974\Desktop\Atividade1-10\Atividade\obj\Debug\net9.0\Atividade.AssemblyInfoInputs.cache
+C:\Users\450974\Desktop\Atividade1-10\Atividade\obj\Debug\net9.0\Atividade.AssemblyInfo.cs
+C:\Users\450974\Desktop\Atividade1-10\Atividade\obj\Debug\net9.0\Atividade.csproj.CoreCompileInputs.cache
+C:\Users\450974\Desktop\Atividade1-10\Atividade\obj\Debug\net9.0\Atividade.dll
+C:\Users\450974\Desktop\Atividade1-10\Atividade\obj\Debug\net9.0\refint\Atividade.dll
+C:\Users\450974\Desktop\Atividade1-10\Atividade\obj\Debug\net9.0\Atividade.pdb
+C:\Users\450974\Desktop\Atividade1-10\Atividade\obj\Debug\net9.0\Atividade.genruntimeconfig.cache
+C:\Users\450974\Desktop\Atividade1-10\Atividade\obj\Debug\net9.0\ref\Atividade.dll
